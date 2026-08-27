@@ -1,7 +1,7 @@
 CREATE DATABASE veterinario;
 USE veterinario;
 
-CREATE TABLE usuario(
+CREATE TABLE cliente(
     id INT AUTO_INCREMENT PRIMARY KEY,
     nome VARCHAR(100) NOT NULL,
     email VARCHAR(200) NOT NULL,
@@ -16,5 +16,5 @@ CREATE TABLE animais(
     raca VARCHAR(50) NOT NULL,
     idade INT NOT NULL,
     dono_id INT,
-    FOREIGN KEY (dono_id) REFERENCES usuario(id)
+    FOREIGN KEY (dono_id) REFERENCES cliente(id)
 );
